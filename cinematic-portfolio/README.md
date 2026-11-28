@@ -1,3 +1,3 @@
-# Cinematic portfolio
+# Cinematic portfolio — Eldiyar Rakhmatullaev
 
-Static HTML/CSS/JS version of Eldiyar Rakhmatullaev’s portfolio. Open `index.html` from a local web server. Images are reused from `../showcase/assets/`. The hosted Site uses the same source and includes local copies of the assets.
+Static portfolio with the published project interactions and animation. Serve this repository with any static web server and open `cinematic-portfolio/index.html`. Project images are reused from `showcase/assets/`; the transparent portrait is in `cinematic-portfolio/assets/`. The hosted ChatGPT Site is published from a separate Sites source repository.
