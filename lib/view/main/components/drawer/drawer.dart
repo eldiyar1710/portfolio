@@ -6,6 +6,7 @@ import 'knowledges.dart';
 import 'about.dart';
 import 'my_skill.dart';
 import 'experience.dart';
+import 'background_story.dart';
 import 'package:flutter_portfolio/view/common/glass_container.dart';
 class CustomDrawer extends StatelessWidget {
   const CustomDrawer({super.key});
@@ -27,6 +28,7 @@ class CustomDrawer extends StatelessWidget {
                   children: [
                     PersonalInfo(),
                     Experience(),
+                    BackgroundStory(),
                     MySKills(),
                     Knowledges(),
                     Divider(),

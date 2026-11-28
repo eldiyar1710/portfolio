@@ -50,6 +50,12 @@ class Experience extends StatelessWidget {
           child: Text(l.t('experience_title'), style: const TextStyle(color: Colors.white)),
         ),
         ExperienceItem(
+          company: 'SHAHTECH',
+          role: l.t('it_specialist'),
+          period: '2026',
+          points: const [],
+        ),
+        ExperienceItem(
           company: 'AMANBAY TECH',
           role: l.t('experience_role'),
           period: '2025–2026',
@@ -60,6 +66,12 @@ class Experience extends StatelessWidget {
             l.t('exp_p4'),
             l.t('exp_p5'),
           ],
+        ),
+        ExperienceItem(
+          company: 'AVR Group',
+          role: l.t('it_specialist'),
+          period: '2022–2025',
+          points: const [],
         ),
       ],
     );
