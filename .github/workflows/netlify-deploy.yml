@@ -1,7 +1,5 @@
-name: Netlify Deploy
+name: Netlify Deploy (manual)
 on:
-  push:
-    branches: ["main"]
   workflow_dispatch:
 jobs:
   build-and-deploy:

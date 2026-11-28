@@ -32,3 +32,7 @@ The web showcase was checked in a browser at desktop, 768px, 390px and 320px wid
 ## Third-party software
 
 Three.js is distributed under the MIT license; see `showcase/vendor/THREE-LICENSE.txt`.
+
+## GitHub Pages deployment
+
+The public portfolio at `https://eldiyar1710.github.io/portfolio/` is published automatically from `docs/` on every push to `main`. Edit files in `docs/` to change the live site. `cinematic-portfolio/` is the matching source snapshot; original project imagery also lives in `showcase/assets/`. The older Netlify Flutter workflow is available for manual runs only.
